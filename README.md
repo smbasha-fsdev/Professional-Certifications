@@ -15,7 +15,7 @@
 
 *A comprehensive collection of verified professional certifications, digital achievement badges, and structured technical learning milestones earned through globally recognized learning platforms.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-smbashadev-181717?style=flat-square&logo=github)](https://github.com/smbashadev)
+[![GitHub](https://img.shields.io/badge/GitHub-smbasha-fsdev-181717?style=flat-square&logo=github)](https://github.com/smbasha-fsdev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shaikbasha--dev-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/shaikbasha-dev/)
 
 </div>
@@ -103,7 +103,7 @@ The following certifications demonstrate continuous learning across programming 
 | **Completion Date** | September 27, 2026 |
 | **Credential ID** | 3C7D26F88368 |
 | **Verification Status** | Verified |
-| **Certificate** | [View Certificate](https://github.com/smbashadev/Professional-Certifications/blob/main/java_basic%20certificate.pdf) |
+| **Certificate** | [View Certificate](https://github.com/smbasha-fsdev/Professional-Certifications/blob/main/java_basic%20certificate.pdf) |
 
 ### Skills Demonstrated
 
